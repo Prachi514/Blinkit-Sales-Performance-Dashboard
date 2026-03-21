@@ -19,11 +19,6 @@ This project showcases an interactive sales analytics dashboard built using Powe
 
 ---
 
-### 📷 Dashboard Preview  
-![Dashboard](dashboard.png)
-
----
-
 ### 💡 Insights Gained  
 - Identified top-performing product categories  
 - Observed sales trends over time  
